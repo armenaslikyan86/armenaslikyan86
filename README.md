@@ -1,6 +1,10 @@
-# Java & Spring Boot
+# Hi, I’m Armen 👋
 
-These projects explore how backend services handle retries, pass messages between systems, and work with SQL.
+I’m a **Java backend engineer** based in Yerevan, Armenia. I build APIs and background services that help creative teams turn designs into images and videos.
+
+I like taking a problem I’ve run into and building a small project to see how it works. The examples below cover everything from retrying a request safely to tracing a message through Kafka.
+
+`Java` `Spring Boot` `PostgreSQL` `Kafka` `Docker` `Kubernetes` `AWS`
 
 ## [Device Monitoring](https://github.com/armenaslikyan86/device-monitoring)
 
