@@ -4,7 +4,15 @@ I’m a **Java backend engineer** based in Yerevan, Armenia. I build APIs and ba
 
 I like taking a problem I’ve run into and building a small project to see how it works. The examples below cover everything from retrying a request safely to tracing a message through Kafka.
 
-`Java` `Spring Boot` `PostgreSQL` `Kafka` `Docker` `Kubernetes` `AWS`
+<p>
+  <img src="assets/stack/java.svg" alt="Java" width="82" height="38">
+  <img src="assets/stack/spring-boot.svg" alt="Spring Boot" width="128" height="38">
+  <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="133" height="38">
+  <img src="assets/stack/kafka.svg" alt="Kafka" width="85" height="38">
+  <img src="assets/stack/docker.svg" alt="Docker" width="98" height="38">
+  <img src="assets/stack/kubernetes.svg" alt="Kubernetes" width="127" height="38">
+  <img src="assets/stack/aws.svg" alt="AWS" width="90" height="38">
+</p>
 
 ## [Device Monitoring](https://github.com/armenaslikyan86/device-monitoring)
 
