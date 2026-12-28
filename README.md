@@ -1,32 +1,17 @@
-# Hey, I'm Armen 👋
+# Java & Spring Boot
 
-Backend engineer based in **Yerevan, Armenia**, currently working at **Bynder**.
-I focus on building reliable backend systems, managing infrastructure, and keeping databases happy.
+These projects explore how backend services handle retries, pass messages between systems, and work with SQL.
 
-## 🛠 Tech Stack
+## [Device Monitoring](https://github.com/armenaslikyan86/device-monitoring)
 
-**Languages & Frameworks** — Java, Spring Boot  
-**Databases** — PostgreSQL, Redis, SAP HANA  
-**Infrastructure** — Kubernetes, AWS, Docker  
-**Tools** — Flyway, Git, JetBrains IDEs (JetBrains Mono Nerd Font enjoyer)
+What happens when a device sends the same reading twice? This Spring Boot API recognizes a retry of the latest reading and avoids opening a duplicate alert. It saves each new reading and its alert changes in a single transaction.
 
-## 🔧 What I Work On
+[Try the API](https://github.com/armenaslikyan86/device-monitoring#try-it-with-curl) · [Read the design notes](https://github.com/armenaslikyan86/device-monitoring/blob/main/docs/architecture.md) · [See the service code](https://github.com/armenaslikyan86/device-monitoring/blob/main/src/main/java/dev/monitoring/service/MonitoringService.java)
 
-- Backend API development and integrations
-- Database design, migrations, and optimization
-- Infrastructure management and troubleshooting
-- Containerization and cloud deployments on AWS/K8s
+## More projects
 
-## 🐱 Outside of Code
-
-I share my space with a golden chinchilla Scottish Fold with green-blueish eyes.  
-Coding sessions are best with chill electronic music in the background.
-
----
-
-📍 Yerevan, Armenia
-
-<!---
-armenaslikyan86/armenaslikyan86 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+| Project | What to look for |
+| --- | --- |
+| [Kafka messaging](https://github.com/armenaslikyan86/kafka_demo) | Follow a message from an HTTP request through a Kafka producer and consumer. |
+| [Hibernate and SQL](https://github.com/armenaslikyan86/hibernate_with_custom_sql_function_query) | Register a custom SQL function in Hibernate and call it from JPQL. |
+| [Design Data Analyzer](https://github.com/armenaslikyan86/design-data-analyzer) | Extract colors and layout patterns from images with a Python CLI that also runs offline. |
